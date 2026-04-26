@@ -4,7 +4,7 @@ A production-ready local AI stack optimized for mid-range consumer hardware (NVI
 
 ## Technical Highlights
 - **Engineered** a high-performance local inference server using **Ollama** and **Docker**, optimizing **GGUF quantization** to run 7B-14B parameter models efficiently on 6GB VRAM.
-- **Benchmarked** various architectures (MoE, Dense, SLMs) using **Tokens Per Second (TPS)** and logic accuracy metrics to balance latency and reasoning quality.
+- **Benchmarking(To Do)** various architectures (MoE, Dense, SLMs) using **Tokens Per Second (TPS)** and logic accuracy metrics to balance latency and reasoning quality.
 - **Deployed** a secure, private **Multi-Modal/RAG** environment with **Open WebUI** and **Tailscale**, enabling encrypted remote access without third-party data exposure.
 
 ## Tech Stack
